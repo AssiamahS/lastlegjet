@@ -1,22 +1,8 @@
 {
- "updated": "2026-12-02T06:17Z",
+ "updated": "2026-12-02T12:17Z",
  "source": "Limitless Sky",
  "source_url": "https://thelimitlesssky.com/empty-legs",
  "legs": [
-  {
-   "id": "empty-leg-220517",
-   "date": "Dec 02",
-   "sort": "2026-12-02T00:00:00+00:00",
-   "from": "GVA",
-   "to": "CIA",
-   "from_city": "Geneve",
-   "to_city": "Rome",
-   "aircraft": "Pilatus PC-24",
-   "category": "",
-   "seats": 6,
-   "operator": "SPARFELL Aviation Group",
-   "price": "\u20ac5,580"
-  },
   {
    "id": "empty-leg-220488",
    "date": "Dec 02",
@@ -170,6 +156,20 @@
    "seats": 8,
    "operator": "Fair Wind Air Charter",
    "price": "\u20ac21,240"
+  },
+  {
+   "id": "empty-leg-218797",
+   "date": "Dec 02",
+   "sort": "2026-12-02T00:00:00+00:00",
+   "from": "VNY",
+   "to": "MRY",
+   "from_city": "Van Nuys",
+   "to_city": "Monterey",
+   "aircraft": "Hawker 900XP",
+   "category": "Midsize",
+   "seats": 7,
+   "operator": "Silver Air Private Jets",
+   "price": "\u20ac4,590"
   }
  ]
 }
