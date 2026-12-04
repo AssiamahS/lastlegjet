@@ -1,8 +1,36 @@
 {
- "updated": "2026-12-04T12:17Z",
+ "updated": "2026-12-04T18:17Z",
  "source": "Limitless Sky",
  "source_url": "https://thelimitlesssky.com/empty-legs",
  "legs": [
+  {
+   "id": "empty-leg-221253",
+   "date": "Dec 04",
+   "sort": "2026-12-04T00:00:00+00:00",
+   "from": "GON",
+   "to": "YYZ",
+   "from_city": "Groton",
+   "to_city": "Toronto",
+   "aircraft": "Global 5000",
+   "category": "Heavy",
+   "seats": 10,
+   "operator": "UberJets | Virtual Hangar",
+   "price": "$11,332"
+  },
+  {
+   "id": "empty-leg-221242",
+   "date": "Dec 04",
+   "sort": "2026-12-04T00:00:00+00:00",
+   "from": "OPF",
+   "to": "PDK",
+   "from_city": "Miami",
+   "to_city": "Atlanta",
+   "aircraft": "Falcon 2000",
+   "category": "Heavy",
+   "seats": 10,
+   "operator": "UberJets | Virtual Hangar",
+   "price": "$13,041"
+  },
   {
    "id": "empty-leg-220813",
    "date": "Dec 04",
@@ -142,34 +170,6 @@
    "seats": 6,
    "operator": "Aircraft Management Group",
    "price": "\u20ac4,230"
-  },
-  {
-   "id": "empty-leg-218922",
-   "date": "Dec 04",
-   "sort": "2026-12-04T00:00:00+00:00",
-   "from": "ESN",
-   "to": "MMU",
-   "from_city": "Easton",
-   "to_city": "Morristown",
-   "aircraft": "Hawker 400XP",
-   "category": "Light",
-   "seats": 6,
-   "operator": "Atlantic Air Charter",
-   "price": "\u20ac3,780"
-  },
-  {
-   "id": "empty-leg-218921",
-   "date": "Dec 04",
-   "sort": "2026-12-04T00:00:00+00:00",
-   "from": "MNZ",
-   "to": "FXE",
-   "from_city": "Washington, D. C.",
-   "to_city": "Fort Lauderdale",
-   "aircraft": "Hawker 800XP",
-   "category": "Midsize",
-   "seats": 7,
-   "operator": "Atlantic Air Charter",
-   "price": "$12,500"
   }
  ]
 }
