@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-05T06:17Z",
+ "updated": "2026-12-05T12:17Z",
  "source": "Limitless Sky",
  "source_url": "https://thelimitlesssky.com/empty-legs",
  "legs": [
+  {
+   "id": "empty-leg-221340",
+   "date": "Dec 05",
+   "sort": "2026-12-05T00:00:00+00:00",
+   "from": "MCT",
+   "to": "ISL",
+   "from_city": "Muscat",
+   "to_city": "Istanbul",
+   "aircraft": "Gulfstream IV",
+   "category": "Heavy",
+   "seats": 10,
+   "operator": "Popotio Aviation",
+   "price": "$35,000"
+  },
   {
    "id": "empty-leg-221282",
    "date": "Dec 05",
@@ -156,20 +170,6 @@
    "seats": 6,
    "operator": "Encore Jet Management, LLC",
    "price": "\u20ac3,825"
-  },
-  {
-   "id": "empty-leg-218770",
-   "date": "Dec 05",
-   "sort": "2026-12-05T00:00:00+00:00",
-   "from": "AUZ",
-   "to": "SCF",
-   "from_city": "Aurora",
-   "to_city": "Scottsdale",
-   "aircraft": "Falcon 900B",
-   "category": "Heavy",
-   "seats": 10,
-   "operator": "Chicago Jet Group",
-   "price": "\u20ac18,270"
   }
  ]
 }
