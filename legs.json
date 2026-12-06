@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-06T12:17Z",
+ "updated": "2026-12-06T18:17Z",
  "source": "Limitless Sky",
  "source_url": "https://thelimitlesssky.com/empty-legs",
  "legs": [
+  {
+   "id": "empty-leg-221494",
+   "date": "Dec 06",
+   "sort": "2026-12-06T00:00:00+00:00",
+   "from": "STL",
+   "to": "JAN",
+   "from_city": "St. Louis",
+   "to_city": "Jackson",
+   "aircraft": "Learjet 60XR",
+   "category": "Midsize",
+   "seats": 7,
+   "operator": "Magellan Jets",
+   "price": "$10,125"
+  },
   {
    "id": "empty-leg-220447",
    "date": "Dec 06",
@@ -156,20 +170,6 @@
    "seats": 7,
    "operator": "Lone Star Aviators, LLC",
    "price": "$4,100"
-  },
-  {
-   "id": "empty-leg-218799",
-   "date": "Dec 06",
-   "sort": "2026-12-06T00:00:00+00:00",
-   "from": "PVR",
-   "to": "MMSL",
-   "from_city": "Puerto Vallarta",
-   "to_city": "Cabo San Lucas",
-   "aircraft": "Gulfstream G550",
-   "category": "Ultra Long Range",
-   "seats": 12,
-   "operator": "Silver Air Private Jets",
-   "price": "\u20ac9,720"
   }
  ]
 }
