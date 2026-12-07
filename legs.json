@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:17Z",
+ "updated": "2026-12-07T12:17Z",
  "source": "Limitless Sky",
  "source_url": "https://thelimitlesssky.com/empty-legs",
  "legs": [
@@ -130,34 +130,6 @@
    "price": "\u20ac5,850"
   },
   {
-   "id": "empty-leg-220920",
-   "date": "Dec 07",
-   "sort": "2026-12-07T00:25:00+00:00",
-   "from": "BTH",
-   "to": "SOQ",
-   "from_city": "Pulau Batam",
-   "to_city": "Sorong",
-   "aircraft": "Hawker 850XP",
-   "category": "Midsize",
-   "seats": 7,
-   "operator": "CeoJetset (PT",
-   "price": "\u20ac14,850"
-  },
-  {
-   "id": "empty-leg-221162",
-   "date": "Dec 07",
-   "sort": "2026-12-07T02:45:00+00:00",
-   "from": "BOD",
-   "to": "LBG",
-   "from_city": "Bordeaux",
-   "to_city": "Paris",
-   "aircraft": "Embraer 145LR",
-   "category": "",
-   "seats": 6,
-   "operator": "Valljet Airline",
-   "price": "\u20ac4,815"
-  },
-  {
    "id": "empty-leg-218303",
    "date": "Dec 07",
    "sort": "2026-12-07T03:00:00+00:00",
@@ -169,6 +141,34 @@
    "category": "Super Midsize",
    "seats": 8,
    "operator": "SPARFELL Aviation Group",
+   "price": "\u20ac5,850"
+  },
+  {
+   "id": "empty-leg-219000",
+   "date": "Dec 07",
+   "sort": "2026-12-07T06:45:00+00:00",
+   "from": "AMS",
+   "to": "GVA",
+   "from_city": "Amsterdam",
+   "to_city": "Geneve",
+   "aircraft": "Cessna Citation CJ2",
+   "category": "Light",
+   "seats": 6,
+   "operator": "Bartolini Air",
+   "price": "\u20ac4,545"
+  },
+  {
+   "id": "empty-leg-221344",
+   "date": "Dec 07",
+   "sort": "2026-12-07T07:55:00+00:00",
+   "from": "FMM",
+   "to": "MUC",
+   "from_city": "Memmingen",
+   "to_city": "Munich",
+   "aircraft": "Challenger 300",
+   "category": "Super Midsize",
+   "seats": 8,
+   "operator": "DAS Private Jets",
    "price": "\u20ac5,850"
   }
  ]
